@@ -4,6 +4,9 @@
 
 
 **Bước 1. Pull code và build image**
+
+_Chú ý: Vì dùng win nên sẽ dùng terminal để chạy các lệnh này_
+
 ```
 git clone https://github.com/docker/welcome-to-docker
 cd welcome-to-docker
