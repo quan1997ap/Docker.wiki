@@ -1,3 +1,19 @@
 # Chạy ứng dụng demo
 
 ![image](https://github.com/user-attachments/assets/cfde2403-2e2c-42bf-910c-c242752a1e58)
+
+
+**Bước 1. Pull code và build image**
+```
+git clone https://github.com/docker/welcome-to-docker
+cd welcome-to-docker
+
+docker build -t welcome-to-docker .
+
+```
+
+
+**Bước 2: Run Image**
+Once the build is complete, an image will appear in the Images tab. Select the image name to see its details. Select Run to run it as a container. In the Optional settings remember to specify a port number (something like 8089).
+
+
